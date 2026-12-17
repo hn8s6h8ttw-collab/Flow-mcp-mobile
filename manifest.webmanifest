@@ -1,7 +1,7 @@
 {
   "name": "Flow Mobile Studio",
   "short_name": "Flow Studio",
-  "description": "A free mobile companion for preparing Google Flow prompts.",
+  "description": "A free mobile workspace for planning Flow projects, characters, storyboards and video prompts.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
