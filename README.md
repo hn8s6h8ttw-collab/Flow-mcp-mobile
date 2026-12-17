@@ -1,42 +1,40 @@
 # Flow Mobile Studio
 
-A free, mobile-first PWA companion for preparing prompts for Google Flow.
+A free, iPhone-first progressive web app for planning multi-scene creative projects for Google Flow.
 
-## Current features
+## What it can do
 
-- Responsive interface designed for iPhone and other mobile browsers
-- Structured scene prompt builder
-- Copy prompt to clipboard
-- One-tap link to Google Flow
-- Installable PWA with basic offline shell
+- Create and manage multiple film, advert, music-video and reel projects
+- Save reusable character profiles (appearance, clothing and behaviour notes)
+- Plan ordered shots with action, shot type, camera movement, lighting and duration
+- Build scene prompts that combine project style, selected characters and continuity notes
+- Assemble a full storyboard prompt set
+- Save first-frame, last-frame and video-continuation notes per scene
+- Export and restore a JSON backup; export a storyboard as text
+- Install as a PWA and use the workspace offline
 
-## Important limitation
+## Important generation limitation
 
-This is a prompt-preparation companion, **not an automated Flow MCP server**. The original GTAI-1/flow-mcp project operates a dedicated desktop Chrome session through Playwright/Chrome DevTools Protocol. Its documented setup requires a Mac or Windows computer and says it cannot run on a phone or cloud workspace.
+This is a **mobile creative planning studio**, not a hosted Flow MCP automation server. It does not directly generate images or videos, control a Google Flow session, inspect generation credits, or download Flow results automatically. Copy a scene prompt into Google Flow and perform generation there. You can record frame descriptions and continuation instructions in this app, then use them when continuing a clip in Flow.
 
-This project deliberately does not pretend that a static GitHub Pages site can control a private Google Flow session. No Google password, session cookie, or API key is requested or stored.
+The original GTAI-1/flow-mcp project controls a dedicated desktop Chrome session using Playwright / Chrome DevTools Protocol. Its documented setup requires a desktop environment and Node.js; a static GitHub Pages PWA cannot run that local desktop browser automation on an iPhone.
 
-## Free hosting on GitHub Pages
+No Google password, session cookie, API key, paid API or external runtime library is requested by this app.
 
-1. Open this repository's **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch **main** and folder **/ (root)**, then Save.
-4. Wait for GitHub Pages to publish the site.
+## Data and privacy
 
-The site URL will normally be:
+Projects, characters, scenes and notes are stored in the browser's local storage on the device. They are not synced to GitHub or a cloud database. Export a JSON backup regularly. Clearing Safari website data can erase local studio data. Importing a backup replaces the current local data after confirmation.
 
-`https://hn8s6h8ttw-collab.github.io/Flow-mcp-mobile/`
+## Free hosting
+
+GitHub Pages hosts the static app. Source code and hosting can be free under GitHub's plan and usage rules. Google Flow generation is separate and remains subject to Google's account eligibility, product availability and any applicable limits.
 
 ## Install on iPhone
 
 1. Open the published Pages URL in Safari.
 2. Tap Share.
 3. Choose **Add to Home Screen**.
-4. Open Flow Mobile Studio from the Home Screen.
-
-## Cost
-
-The PWA source and GitHub Pages hosting can be free under GitHub's current plan and usage rules. Google Flow generation remains subject to Google's own account eligibility, product availability, and credit limits. No paid hosting or API is used by this PWA.
+4. Launch Flow Mobile Studio from the Home Screen.
 
 ## License
 
