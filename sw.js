@@ -1,4 +1,4 @@
-const CACHE_NAME = 'flow-mobile-studio-v1';
+const CACHE_NAME = 'flow-mobile-studio-v2';
 const APP_CACHE_PREFIX = 'flow-mobile-studio-';
 const APP_ASSETS = [
   './',
